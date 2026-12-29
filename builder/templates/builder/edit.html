@@ -10,6 +10,8 @@
 <div class="card" style="max-width: 600px; min-width: fit-content;">
   <div class="card-body">
     <form method="post">
+      {# Enter activates the first submit button, which would otherwise regenerate the webhook secret. #}
+      <input type="submit" value="Save" hidden>
       {% for field in form %}
       <div class="mb-2 {% if field.errors %}is-invalid{% endif %}">
         {{ field.label_tag }}
